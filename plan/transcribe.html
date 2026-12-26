@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#121311" />
+    <meta name="description" content="獨立主題附錄：抓歌／採譜。鎖定調性、抓旋律進行與組成、從候選和弦定案，並以陳粒〈小半〉做可點擊發聲的示範。" />
+    <title>抓歌／採譜｜Guitar Learning Map</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <script src="./transcribe.js" defer></script>
+  </head>
+  <body class="plan-page transcribe-page">
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <a class="brand" href="../index.html#top" aria-label="回到學習地圖">
+        <span class="brand-mark" aria-hidden="true">GL</span>
+        <span>Guitar Learning Map</span>
+      </a>
+      <nav class="primary-nav" aria-label="主要導覽">
+        <a href="../index.html#placement">從哪開始</a>
+        <a href="../index.html#roadmap">學習路線</a>
+        <a href="../index.html#curriculum">每週課程</a>
+        <a href="../index.html#library">Playlist</a>
+        <a href="./index.html">學習計劃</a>
+        <a href="./transcribe.html" aria-current="page">抓歌／採譜</a>
+      </nav>
+      <a class="header-progress" id="resume-link" href="../index.html#curriculum" aria-label="繼續上次的每週流程">
+        <span id="header-progress-label">繼續</span>
+        <span class="mini-meter"><span id="header-progress-bar"></span></span>
+      </a>
+    </header>
+
+    <main id="main">
+      <section class="plan-hero">
+        <p class="eyebrow">獨立主題附錄</p>
+        <h1>抓歌／採譜</h1>
+        <p>旋律抓音與和弦判斷的完整流程。先鎖定調性，再抓進行與組成，最後從候選和弦定案。示範曲是陳粒〈小半〉；可點擊的旋律是教學示範，不是原曲逐音人聲採譜。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#part-e">直接聽〈小半〉示範</a>
+          <a class="button button-quiet" href="./index.html">計畫總覽</a>
+          <a class="button button-quiet" href="./appendix.html">分類附錄</a>
+        </div>
+      </section>
+
+      <div class="plan-layout">
+        <nav class="plan-toc" aria-label="本頁目錄">
+          <p>本頁目錄</p>
+          <ol>
+            <li class="toc-l2"><a href="#how-to-use">怎麼用這一頁</a></li>
+            <li class="toc-l2"><a href="#part-a">A · 鎖定調性與音階</a></li>
+            <li class="toc-l2"><a href="#part-b">B · 確認旋律進行</a></li>
+            <li class="toc-l2"><a href="#part-c">C · 確認旋律組成</a></li>
+            <li class="toc-l2"><a href="#part-d">D · 從候選和弦定案</a></li>
+            <li class="toc-l2"><a href="#part-e">E · 〈小半〉實戰示範</a></li>
+            <li class="toc-l2"><a href="#references">參考出處</a></li>
+          </ol>
+        </nav>
+
+        <article class="prose" id="top">
+          <p>抓歌（也叫採譜、聽寫）是把聽到的音樂寫成彈得出來的音與和弦。盧家宏把這件事拆成找調、抓旋律、抓節奏、抓低音、抓和弦五種能力（<a href="https://www.guitarlu.net/lesson-transcribe-01-what-is-transcribing.html" target="_blank" rel="noopener noreferrer">吉他抓歌入門</a>）。這一頁依那個順序走：先把 12 個半音收成可用的音階，再抓旋律怎麼走、每個音扮演什麼角色，最後才決定和弦。</p>
+          <p>抓歌應用排在 Stage 2 順階和弦之後。每週主線仍以學習地圖為準；這一頁是獨立主題附錄，需要時再打開。</p>
+
+          <h2 id="how-to-use">怎麼用這一頁</h2>
+          <p>每一段先講原理，再給圖，再給可點擊的聲音。聲音全部由瀏覽器的 Web Audio 合成，沒有外部音檔。第一次點擊時，瀏覽器會要求啟動音訊。</p>
+          <div class="audio-dock" role="region" aria-label="播放控制">
+            <p id="audio-status" aria-live="polite">就緒。點一下即可發聲。</p>
+            <button type="button" class="audio-btn" id="audio-stop">停止</button>
+          </div>
+          <noscript><p class="noscript-card">互動發聲需要 JavaScript。原理、圖示與出處連結仍可閱讀。</p></noscript>
+
+          <h2 id="part-a">A · 鎖定調性與音階範圍</h2>
+          <p>找到主音之後，下一步是確認大調或小調，並把候選音從 12 個半音收到 7 個順階音，必要時再收到 5 個五聲音階音。調性一旦確定，後面每個音都變成「在少數候選裡挑」（<a href="https://www.songscription.ai/blog/ear-training-for-transcription" target="_blank" rel="noopener noreferrer">Songscription：先找調與拍</a>；<a href="https://www.youtube.com/watch?v=gnSOSGlV7Vc" target="_blank" rel="noopener noreferrer">樂手巢：三秒抓到音階指型</a>）。</p>
+
+          <h3 id="major-minor">確認大調或小調</h3>
+          <p>主音只告訴你「家」在哪裡。接著把主音上的大三和弦與小三和弦輪流貼到歌曲底下聽：哪一個比較像家，調式就往哪一邊走。大三與小三只差中間那個三度音，一個半音就會讓整個和弦變亮或變暗（<a href="https://hellomusictheory.com/learn/ear-training-guide/" target="_blank" rel="noopener noreferrer">HelloMusicTheory：先分辨大小三和弦</a>）。Nathaniel School 也建議把主和弦墊在旋律下面，聽哪一個比較像床（<a href="https://www.nathanielschool.com/lessons/piano-ear-training-workout-transcribe-harmonise-transpose/" target="_blank" rel="noopener noreferrer">Ear Training Workout</a>）。</p>
+          <div class="audio-row">
+            <button type="button" class="audio-btn" data-tone="G3">主音 G</button>
+            <button type="button" class="audio-btn" data-chord="G" data-label="G 大三和弦">G 大三</button>
+            <button type="button" class="audio-btn" data-chord="Gm" data-label="G 小三和弦">G 小三</button>
+            <button type="button" class="audio-btn" data-scale="g-major">G 大調音階</button>
+          </div>
+          <p>先聽主音 G，再比較 G 大三（G–B–D）與 G 小三（G–B♭–D），最後聽 <code>G A B C D E F♯ G</code>。〈小半〉原調是 G 大調，後面示範都用這組音。</p>
+
+          <h3 id="tempo-beat">鎖定速度與第一拍</h3>
+          <p>調性之外，還要先抓住速度與第一拍。腳跟著鼓點走，再數一小節有幾拍；拍號與速度寫下來之後，旋律與和弦才有格子可放（<a href="https://guitarsocialclub.com/en/blog/ear-training/transcribe-a-song-by-ear-guitar/" target="_blank" rel="noopener noreferrer">Guitar Social Club：先抓速度與拍號</a>；<a href="https://hellomusictheory.com/learn/ear-training-guide/" target="_blank" rel="noopener noreferrer">HelloMusicTheory：節奏聽寫</a>）。〈小半〉是 12/8 拍，每小節四組三連音，附點四分音符約 55–56 BPM（<a href="https://www.jitabang.com/jitapu/68875.html" target="_blank" rel="noopener noreferrer">吉他幫</a>）。</p>
+
+          <figure class="diagram">
+            <svg viewBox="0 0 760 280" role="img" aria-labelledby="funnel-title funnel-desc">
+              <title id="funnel-title">候選音收斂漏斗圖</title>
+              <desc id="funnel-desc">十二個半音先收到 G 大調七個順階音，再收到 G 大調五聲音階五個音。</desc>
+              <rect x="20" y="24" width="720" height="64" rx="14" fill="#232620" stroke="#343830"/>
+              <text x="40" y="50" fill="#efb35b" font-size="13" font-weight="700">12 個半音</text>
+              <text x="40" y="72" fill="#f3f1e9" font-size="15">G　G♯　A　A♯　B　C　C♯　D　D♯　E　F　F♯</text>
+              <polygon points="380,96 400,118 360,118" fill="#efb35b"/>
+              <rect x="90" y="126" width="580" height="58" rx="14" fill="#1b1d1a" stroke="#83c7b3"/>
+              <text x="110" y="150" fill="#83c7b3" font-size="13" font-weight="700">G 大調 7 個順階音</text>
+              <text x="110" y="170" fill="#f3f1e9" font-size="15">G　A　B　C　D　E　F♯　　（1 2 3 4 5 6 7）</text>
+              <polygon points="380,192 400,214 360,214" fill="#83c7b3"/>
+              <rect x="160" y="222" width="440" height="46" rx="14" fill="#1b1d1a" stroke="#8fb8db"/>
+              <text x="180" y="250" fill="#8fb8db" font-size="15">G 大調五聲 5 音：G　A　B　D　E　　（1 2 3 5 6）</text>
+            </svg>
+            <figcaption>候選音收斂漏斗：先確認主音與大小調，再把 12 個半音收到 7 個順階音；旋律若明顯繞過半音，可先用 5 個五聲音階音定位（<a href="https://www.themusicalear.com/how-to-transcribe-a-song/" target="_blank" rel="noopener noreferrer">The Musical Ear</a>）。</figcaption>
+          </figure>
+
+          <h2 id="part-b">B · 確認旋律進行</h2>
+          <p>旋律進行要回答兩件事：音怎麼走，以及句子落在哪裡。先求輪廓正確，再逐音修正（<a href="https://music-theory-practice.com/ear-training/melodic-dictation" target="_blank" rel="noopener noreferrer">Music Theory Practice：先抓起音、最高音、句尾</a>）。</p>
+
+          <h3 id="slice-loop">1. 切小段、降速循環、先唱再彈</h3>
+          <ol>
+            <li>一次只取 1–2 小節，或 4 個音一組（<a href="https://tuneara.com/guides/transcribe-simple-melody/" target="_blank" rel="noopener noreferrer">Tuneara</a>；<a href="https://www.nathanielschool.com/lessons/piano-ear-training-workout-transcribe-harmonise-transpose/" target="_blank" rel="noopener noreferrer">Nathaniel School</a>）。</li>
+            <li>降到原速的 50–75%，音高保持不變，再循環這一段（<a href="https://riffloop.app/how-to-transcribe-music-by-ear/" target="_blank" rel="noopener noreferrer">Riffloop</a>；<a href="https://www.songscription.ai/blog/ear-training-for-transcription" target="_blank" rel="noopener noreferrer">Songscription</a>）。</li>
+            <li>先唱出來，再上琴找。唱得出來，手指才有目標（<a href="https://www.justinguitar.com/guitar-lessons/the-process-of-transcribing-tr-101" target="_blank" rel="noopener noreferrer">JustinGuitar TR-101</a>）。</li>
+            <li>停在目標音立刻暫停：最後聽到的那個音會留在耳朵裡（<a href="https://www.justinguitar.com/guitar-lessons/the-process-of-transcribing-tr-101" target="_blank" rel="noopener noreferrer">JustinGuitar：The last thing you hear, stays in your ear</a>）。</li>
+          </ol>
+
+          <h3 id="anchors">2. 先抓輪廓錨點</h3>
+          <p>先標三個錨點：起音、最高音、句尾長音。起音不一定是主音，常常落在當時和弦的組成音附近（<a href="https://idaho.pressbooks.pub/auralskills/chapter/ear-training-introduction-to-melodic-dictation/" target="_blank" rel="noopener noreferrer">Idaho Pressbooks：先找 Do、Mi、Sol</a>；<a href="https://tuneara.com/guides/transcribe-simple-melody/" target="_blank" rel="noopener noreferrer">Tuneara：起音不一定是主音</a>）。</p>
+
+          <h3 id="dual-track">3. 雙軌定位</h3>
+          <p>每個新音同時用兩條線索定位：</p>
+          <ul>
+            <li><strong>相鄰音程</strong>：同音、級進（step）、三度小跳（skip）、四度以上大跳（leap）（<a href="https://hellomusictheory.com/learn/ear-training-guide/" target="_blank" rel="noopener noreferrer">HelloMusicTheory：旋律是一串音程</a>；<a href="https://www.songscription.ai/blog/ear-training-for-transcription" target="_blank" rel="noopener noreferrer">Songscription：先練音程</a>）。</li>
+            <li><strong>首調級數</strong>：用 Movable Do 或數字級數，回頭對照主音 1 級，避免只靠相鄰音程一路累積誤差（<a href="https://tonicsense.com/blog/how-tonic-sense-lessons-actually-work" target="_blank" rel="noopener noreferrer">Tonic Sense：唱名、級數、鍵盤三種練法</a>；<a href="https://music-theory-practice.com/ear-training/melodic-dictation" target="_blank" rel="noopener noreferrer">Music Theory Practice：每個音都對 Do 聽一次</a>）。</li>
+          </ul>
+
+          <h3 id="pitch-rhythm">4. 音高與節奏分開，最後原速覆核</h3>
+          <p>音高還沒穩時，先不要同時改節奏。音都找到之後，再單獨對拍點；最後用 100% 原速跟原曲覆核（<a href="https://riffloop.app/how-to-transcribe-music-by-ear/" target="_blank" rel="noopener noreferrer">Riffloop：音高與節奏分開，再原速檢查</a>；<a href="https://www.justinguitar.com/guitar-lessons/the-process-of-transcribing-tr-101" target="_blank" rel="noopener noreferrer">JustinGuitar：寫下之後再彈</a>）。</p>
+
+          <figure class="diagram">
+            <svg viewBox="0 0 760 300" role="img" aria-labelledby="contour-title contour-desc">
+              <title id="contour-title">旋律輪廓與雙軌定位圖</title>
+              <desc id="contour-desc">教學示範句標出起音、最高音、句尾錨點，相鄰音以級進或跳進箭頭連接，並對照主音 Do 的級數。</desc>
+              <line x1="50" y1="230" x2="720" y2="230" stroke="#343830"/>
+              <text x="50" y="258" fill="#7d7e75" font-size="12">時間 →　教學示範句，用來說明錨點與雙軌定位，不是〈小半〉原曲旋律</text>
+              <polyline points="90,170 190,190 290,210 390,90 490,150 590,130 690,210" fill="none" stroke="#efb35b" stroke-width="3"/>
+              <g fill="#f3f1e9" font-size="13" text-anchor="middle">
+                <circle cx="90" cy="170" r="16" fill="#1b1d1a" stroke="#efb35b"/>
+                <text x="90" y="175">B</text>
+                <text x="90" y="148" fill="#efb35b">起音 · 3</text>
+                <circle cx="190" cy="190" r="16" fill="#1b1d1a" stroke="#8fb8db"/>
+                <text x="190" y="195">A</text>
+                <circle cx="290" cy="210" r="16" fill="#1b1d1a" stroke="#8fb8db"/>
+                <text x="290" y="215">G</text>
+                <circle cx="390" cy="90" r="16" fill="#1b1d1a" stroke="#d99bc1"/>
+                <text x="390" y="95">D</text>
+                <text x="390" y="68" fill="#d99bc1">最高音 · 5</text>
+                <circle cx="490" cy="150" r="16" fill="#1b1d1a" stroke="#8fb8db"/>
+                <text x="490" y="155">B</text>
+                <circle cx="590" cy="130" r="16" fill="#1b1d1a" stroke="#8fb8db"/>
+                <text x="590" y="135">C</text>
+                <circle cx="690" cy="210" r="16" fill="#1b1d1a" stroke="#83c7b3"/>
+                <text x="690" y="215">G</text>
+                <text x="690" y="188" fill="#83c7b3">句尾 · 1</text>
+              </g>
+              <g fill="#b4b3a9" font-size="11" text-anchor="middle">
+                <text x="140" y="168">級進下行</text>
+                <text x="240" y="188">級進下行</text>
+                <text x="340" y="140">大跳上行</text>
+                <text x="440" y="108">跳進下行</text>
+                <text x="540" y="128">級進上行</text>
+                <text x="640" y="160">大跳下行</text>
+                <text x="90" y="278">3</text>
+                <text x="190" y="278">2</text>
+                <text x="290" y="278">1</text>
+                <text x="390" y="278">5</text>
+                <text x="490" y="278">3</text>
+                <text x="590" y="278">4</text>
+                <text x="690" y="278">1＝Do</text>
+              </g>
+            </svg>
+            <figcaption>雙軌定位：上方看相鄰音是級進還是跳進，下方用級數回頭對照主音 Do。先固定起音、最高音、句尾，再填中間的音。</figcaption>
+          </figure>
+
+          <h2 id="part-c">C · 確認旋律組成</h2>
+          <p>音高找齊之後，還要判斷每個音在結構裡的角色。強拍、長音、句尾多半是骨架；弱拍短音多半是裝飾（<a href="https://www.hoffmanacademy.com/blog/how-to-harmonize-a-melody" target="_blank" rel="noopener noreferrer">Hoffman Academy：和弦內音與非和弦音</a>）。</p>
+
+          <h3 id="chord-tones">1. 和弦內音與非和弦音</h3>
+          <ul>
+            <li><strong>和弦內音（Chord Tones）</strong>：屬於當下和弦的 1、3、5，七和弦再加上 7。強拍、長音、句尾常落在這些骨架音上（<a href="https://www.youtube.com/watch?v=5U3CaYEyEtI" target="_blank" rel="noopener noreferrer">Understanding Chord Tones and Non-Chord Tones</a>）。</li>
+            <li><strong>非和弦音（Non-Chord Tones）</strong>：弱拍短音，常見是順階經過音（passing tones）、鄰音（neighbor tones），或半音經過音。它們連接骨架，通常不各自配一個新和弦（<a href="https://awakenedsoulproductions.com/resources/composition/harmonising-a-melody/" target="_blank" rel="noopener noreferrer">Awakened Soul：先分清和弦內音與經過音</a>）。</li>
+          </ul>
+
+          <h3 id="scale-inventory">2. 盤點音階素材</h3>
+          <p>把整句用到的音列出來：哪些是自然音階、哪些可收進五聲音階、哪些是調外半音或借用音。調外音出現時，先不要急著改調，先看它是不是指向下一個和弦的導音（<a href="https://tuneara.com/guides/transcribe-simple-melody/" target="_blank" rel="noopener noreferrer">Tuneara：不要假設每個音都在調內</a>）。</p>
+
+          <h3 id="motif">3. 動機與重複結構</h3>
+          <p>很多句子會重複，或只改句尾。先認出動機（motif），就不必每個音都從頭硬抓（<a href="https://idaho.pressbooks.pub/auralskills/chapter/ear-training-introduction-to-melodic-dictation/" target="_blank" rel="noopener noreferrer">Idaho Pressbooks：先找重複模式</a>；<a href="https://www.nathanielschool.com/lessons/piano-ear-training-workout-transcribe-harmonise-transpose/" target="_blank" rel="noopener noreferrer">Nathaniel School：兩句相似、只改句尾</a>）。</p>
+
+          <figure class="diagram">
+            <svg viewBox="0 0 760 250" role="img" aria-labelledby="skeleton-title skeleton-desc">
+              <title id="skeleton-title">強拍骨架音與弱拍經過音</title>
+              <desc id="skeleton-desc">G 和弦上一小節教學示範：強拍 B、G、D 是和弦內音，弱拍 A 是經過音。</desc>
+              <text x="30" y="36" fill="#efb35b" font-size="13" font-weight="700">G 和弦 · 教學示範小節 · 強拍看骨架，弱拍看經過</text>
+              <g>
+                <rect x="40" y="60" width="150" height="120" rx="14" fill="#1b1d1a" stroke="#efb35b"/>
+                <text x="115" y="100" text-anchor="middle" fill="#f3f1e9" font-size="28">B</text>
+                <text x="115" y="128" text-anchor="middle" fill="#efb35b" font-size="13">強拍 · 3 級</text>
+                <text x="115" y="150" text-anchor="middle" fill="#b4b3a9" font-size="12">和弦內音</text>
+                <rect x="210" y="78" width="150" height="102" rx="14" fill="#1b1d1a" stroke="#8fb8db"/>
+                <text x="285" y="118" text-anchor="middle" fill="#f3f1e9" font-size="28">A</text>
+                <text x="285" y="144" text-anchor="middle" fill="#8fb8db" font-size="13">弱拍 · 2 級</text>
+                <text x="285" y="164" text-anchor="middle" fill="#b4b3a9" font-size="12">經過音</text>
+                <rect x="380" y="60" width="150" height="120" rx="14" fill="#1b1d1a" stroke="#efb35b"/>
+                <text x="455" y="100" text-anchor="middle" fill="#f3f1e9" font-size="28">G</text>
+                <text x="455" y="128" text-anchor="middle" fill="#efb35b" font-size="13">強拍 · 1 級</text>
+                <text x="455" y="150" text-anchor="middle" fill="#b4b3a9" font-size="12">和弦內音</text>
+                <rect x="550" y="60" width="150" height="120" rx="14" fill="#1b1d1a" stroke="#efb35b"/>
+                <text x="625" y="100" text-anchor="middle" fill="#f3f1e9" font-size="28">D</text>
+                <text x="625" y="128" text-anchor="middle" fill="#efb35b" font-size="13">句尾 · 5 級</text>
+                <text x="625" y="150" text-anchor="middle" fill="#b4b3a9" font-size="12">和弦內音</text>
+              </g>
+              <text x="40" y="214" fill="#b4b3a9" font-size="13">B → A → G：A 以級進穿過兩個和弦內音，所以先當經過音，不必為它另配和弦。</text>
+            </svg>
+            <figcaption>強拍與長音先當骨架；弱拍短音先當經過音或鄰音。這張圖用教學示範小節說明角色，方便對照後面的〈小半〉發聲格。</figcaption>
+          </figure>
+
+          <h2 id="part-d">D · 確定旋律後，怎麼從多個候選和弦裡定案</h2>
+          <p>同一個順階旋律音，至少能放進三個順階三和弦：它可以是根音、三音或五音。以 G 大調的 <strong>B</strong> 為例：它是 <strong>G</strong> 的 3 音、<strong>Em</strong> 的 5 音、<strong>Bm</strong> 的根音，也是 <strong>Cmaj7</strong> 的 7 音（<a href="https://awakenedsoulproductions.com/resources/composition/harmonising-a-melody/" target="_blank" rel="noopener noreferrer">Awakened Soul：每個音階音對應三個和弦</a>；<a href="https://www.youtube.com/watch?v=kMZ665uoZDo" target="_blank" rel="noopener noreferrer">樂手巢：順階和弦</a>）。所以「這個音可以配什麼」永遠先列出候選，再依任務分成兩種情境。</p>
+
+          <figure class="diagram">
+            <div class="map-diagram" role="img" aria-label="G 大調旋律音 B 可對應 G、Em、Bm 與 Cmaj7">
+              <div class="map-note"><b>B</b><span>G 大調 3 級</span></div>
+              <div class="map-chords">
+                <div><b>G · I</b><span>B 是 3 音</span></div>
+                <div><b>Em · vi</b><span>B 是 5 音</span></div>
+                <div><b>Bm · iii</b><span>B 是根音</span></div>
+                <div><b>Cmaj7 · IV</b><span>B 是 7 音</span></div>
+              </div>
+            </div>
+            <figcaption>單一旋律音對應多和弦：G 大調的 B 同時屬於 G、Em、Bm、Cmaj7。定案要靠低音、順階級數與前後功能，不能只看旋律音本身。</figcaption>
+          </figure>
+
+          <h3 id="scenario-1">情境一：抓歌／採譜（還原原曲實際用的和弦）</h3>
+          <ol>
+            <li><strong>先抓低音／貝斯線。</strong>吉他上多半聽第 6、5 弦。多數流行編制裡，低音就是根音，多個候選會立刻縮成一個（<a href="https://chordcreate.com/blog/what-chord-is-this-a-guide-to-Identifying-chords-by-ear" target="_blank" rel="noopener noreferrer">ChordCreate：先找最低音</a>；<a href="https://www.songscription.ai/blog/ear-training-for-transcription" target="_blank" rel="noopener noreferrer">Songscription：先聽 bass</a>；<a href="https://www.youtube.com/watch?v=NDIxitdkzVI" target="_blank" rel="noopener noreferrer">樂手巢：用聽的抓和弦進行</a>）。</li>
+            <li><strong>套順階級數，再聽三度音。</strong>大調裡 1、4、5 是大三，2、3、6 是小三。低音確定後，再聽三度音驗證大小調，並檢查有沒有 sus 或七音（<a href="https://chordcreate.com/blog/what-chord-is-this-a-guide-to-Identifying-chords-by-ear" target="_blank" rel="noopener noreferrer">ChordCreate：五個問題</a>；<a href="https://hellomusictheory.com/learn/ear-training-guide/" target="_blank" rel="noopener noreferrer">HelloMusicTheory：先聽 bass，再寫和弦</a>）。</li>
+            <li><strong>若與旋律衝突或聽感不合，</strong>檢查轉位／斜線和弦（如 <code>C/E</code>、<code>G/B</code>）與離調／借用和弦（<a href="https://chordsonic.com/blog/how-to-find-chords-of-any-song" target="_blank" rel="noopener noreferrer">ChordSonic：斜線和弦會誤導低音</a>；<a href="https://guitarsocialclub.com/en/blog/ear-training/transcribe-a-song-by-ear-guitar/" target="_blank" rel="noopener noreferrer">Guitar Social Club：最後才處理轉位與離調</a>）。</li>
+          </ol>
+
+          <h3 id="scenario-2">情境二：幫旋律配和弦／編曲（從多個合理候選挑出最順的）</h3>
+          <ol>
+            <li>先定和聲節奏。只把強拍與長音當和弦內音，弱拍短音當經過音（<a href="https://www.hoffmanacademy.com/blog/how-to-harmonize-a-melody" target="_blank" rel="noopener noreferrer">Hoffman Academy</a>；<a href="https://iastate.pressbooks.pub/comprehensivemusicianship/chapter/11-1-introduction-to-harmonizing-a-melody-tutorial/" target="_blank" rel="noopener noreferrer">Iowa State：先定樂句與和聲節奏</a>）。</li>
+            <li>先用 I、IV、V 打底，並先定樂句起點與終止式（<a href="https://awakenedsoulproductions.com/resources/composition/harmonising-a-melody/" target="_blank" rel="noopener noreferrer">Awakened Soul：先寫終止式</a>）。</li>
+            <li>依和聲功能排序：主和弦 Tonic（I／vi／iii）→ 下屬 Pre-dominant（IV／ii）→ 屬和弦 Dominant（V／V7／vii°）→ 回到主和弦（<a href="https://docshare.tips/berklee-online-music-theory-handbook_5749b1cdb6d87f58348b45de.html" target="_blank" rel="noopener noreferrer">Berklee Online Music Theory Handbook</a>）。</li>
+            <li>同功能代理（I ↔ vi、IV ↔ ii）與低音線平滑度（轉位、七和弦）用來微調色彩（<a href="https://awakenedsoulproductions.com/resources/composition/harmonising-a-melody/" target="_blank" rel="noopener noreferrer">Awakened Soul：代理和弦與低音線</a>）。</li>
+          </ol>
+
+          <figure class="diagram">
+            <svg viewBox="0 0 760 220" role="img" aria-labelledby="func-title func-desc">
+              <title id="func-title">和聲功能循環圖</title>
+              <desc id="func-desc">功能和聲依主和弦、下屬、屬和弦再回主和弦循環。</desc>
+              <g font-size="14" text-anchor="middle">
+                <rect x="30" y="70" width="150" height="80" rx="16" fill="#1b1d1a" stroke="#efb35b"/>
+                <text x="105" y="104" fill="#efb35b">Tonic</text>
+                <text x="105" y="126" fill="#f3f1e9">I · vi · iii</text>
+                <rect x="220" y="70" width="150" height="80" rx="16" fill="#1b1d1a" stroke="#83c7b3"/>
+                <text x="295" y="104" fill="#83c7b3">Pre-dominant</text>
+                <text x="295" y="126" fill="#f3f1e9">IV · ii</text>
+                <rect x="410" y="70" width="150" height="80" rx="16" fill="#1b1d1a" stroke="#8fb8db"/>
+                <text x="485" y="104" fill="#8fb8db">Dominant</text>
+                <text x="485" y="126" fill="#f3f1e9">V · V7 · vii°</text>
+                <rect x="600" y="70" width="130" height="80" rx="16" fill="#1b1d1a" stroke="#efb35b"/>
+                <text x="665" y="104" fill="#efb35b">Tonic</text>
+                <text x="665" y="126" fill="#f3f1e9">回家</text>
+              </g>
+              <path d="M180 110 H220" stroke="#b4b3a9" marker-end="url(#arrow)"/>
+              <path d="M370 110 H410" stroke="#b4b3a9"/>
+              <path d="M560 110 H600" stroke="#b4b3a9"/>
+              <text x="380" y="40" text-anchor="middle" fill="#b4b3a9" font-size="13">配和弦時，功能和聲通常沿這個方向走；抓歌時則用它檢查聽到的進行是否合理。</text>
+            </svg>
+            <figcaption>和聲功能循環：Tonic → Pre-dominant → Dominant → Tonic。〈小半〉主歌／副歌的 I–vi–ii–V 就是主和弦離開、經過下屬、停在屬和弦再繞回。</figcaption>
+          </figure>
+
+          <h2 id="part-e">E · 實戰示範：陳粒〈小半〉</h2>
+          <p>〈小半〉詞：塗玲子、曲：陳粒，收錄於 2016 年專輯《小夢大半》。下面的調性、拍速與和弦以公開吉他譜交叉核對：原調 G、標準調弦、Capo 0（<a href="https://chord4.com/zh-hant/tabs/24762" target="_blank" rel="noopener noreferrer">Chord4</a>）；12/8 拍、約 55 BPM（<a href="https://www.jitabang.com/jitapu/68875.html" target="_blank" rel="noopener noreferrer">吉他幫</a>）；和弦進行見 <a href="https://www.91pu.com.tw/song/2018/0320/9343.html" target="_blank" rel="noopener noreferrer">91譜</a> 與 Chord4。</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>項目</th><th>資料</th><th>出處</th></tr></thead>
+              <tbody>
+                <tr><td>原調</td><td>G 大調（1＝G，Capo 0）</td><td><a href="https://chord4.com/zh-hant/tabs/24762" target="_blank" rel="noopener noreferrer">Chord4</a></td></tr>
+                <tr><td>拍號與速度</td><td>12/8，約 55–56 BPM（附點四分音符為一拍）</td><td><a href="https://www.jitabang.com/jitapu/68875.html" target="_blank" rel="noopener noreferrer">吉他幫</a></td></tr>
+                <tr><td>主歌／副歌核心</td><td>G → Em（Em7）→ Am → D（D7），級數 I → vi → ii → V，低音 G → E → A → D</td><td><a href="https://chord4.com/zh-hant/tabs/24762" target="_blank" rel="noopener noreferrer">Chord4</a></td></tr>
+                <tr><td>導歌</td><td>E → Am → Cmaj7 → D。E 是 V/ii，用調外音 G♯ 拉向 Am</td><td><a href="https://chord4.com/zh-hant/tabs/24762" target="_blank" rel="noopener noreferrer">Chord4</a></td></tr>
+                <tr><td>間奏</td><td>Fmaj7 → Em → E♭maj7 → D7，低音 F → E → E♭ → D 半音下行</td><td>公開彈唱譜常見寫法；用來示範調式借用。Chord4 公開文字譜未列出這四個間奏和弦，聽辨時仍以原曲低音為準。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="callout">
+            <p><strong>教學示範旋律（依《小半》G 大調 12/8 拍 I–vi–ii–V 進行設計，供練習辨識骨架音與經過音，非原曲逐音人聲採譜）。</strong>原曲人聲旋律受著作權保護，這一頁不提供、也不宣稱逐音還原。</p>
+          </aside>
+
+          <h3 id="step-1-audio">步驟 1 · 調性測試</h3>
+          <p>用 A 段同一組按鈕：主音 G、G 大三與 G 小三對比、G 大調音階。確認耳朵把〈小半〉聽成大調之後，再進入旋律格。</p>
+          <div class="audio-row">
+            <button type="button" class="audio-btn" data-tone="G3">主音 G</button>
+            <button type="button" class="audio-btn" data-chord="G" data-label="G 大三和弦">G 大三</button>
+            <button type="button" class="audio-btn" data-chord="Gm" data-label="G 小三和弦">G 小三</button>
+            <button type="button" class="audio-btn" data-scale="g-major">G 大調音階</button>
+          </div>
+
+          <h3 id="step-2-audio">步驟 2 與 3 · 在 12/8 的 I–vi–ii–V 上拆旋律</h3>
+          <p>每一小節四拍，對應 12/8 的四組三連音。金色是和弦內音，藍色是經過音。可切換原速 56 BPM 與降速 65%（約 36 BPM）。點單一音符或單一小節會立刻發聲，播放時會同步高亮。</p>
+          <div class="audio-row">
+            <button type="button" class="audio-btn" id="tempo-full" aria-pressed="true">原速 56 BPM</button>
+            <button type="button" class="audio-btn" id="tempo-slow" aria-pressed="false">降速 36 BPM</button>
+          </div>
+          <div class="audio-row">
+            <button type="button" class="audio-btn" data-demo="melody">示範旋律</button>
+            <button type="button" class="audio-btn" data-demo="skeleton">只聽強拍骨架音</button>
+            <button type="button" class="audio-btn" data-demo="bass">低音線 G–E–A–D</button>
+            <button type="button" class="audio-btn" data-demo="chords">完整和弦進行</button>
+            <button type="button" class="audio-btn" data-demo="full">旋律＋和弦合奏</button>
+          </div>
+          <div class="demo-score" id="demo-score" aria-label="教學示範旋律格"></div>
+
+          <h3 id="step-4-audio">步驟 4 · 同音多和弦 A/B 實聽</h3>
+          <p>固定上方旋律長音 <strong>B</strong>（G 大調 3 級），只換底下的和弦。同一個 B，配 G、Em、Cmaj7、Bm 會得到不同色彩。這就是為什麼抓歌不能只看旋律音。</p>
+          <div class="audio-row">
+            <button type="button" class="audio-btn" data-ab="G">B 上配 G（I）</button>
+            <button type="button" class="audio-btn" data-ab="Em">B 上配 Em（vi）</button>
+            <button type="button" class="audio-btn" data-ab="Cmaj7">B 上配 Cmaj7（IVmaj7）</button>
+            <button type="button" class="audio-btn" data-ab="Bm">B 上配 Bm（iii）</button>
+          </div>
+
+          <h3 id="advanced-audio">進階 · 導歌與間奏</h3>
+          <p>導歌出現調外音：E 大三和弦含 G♯，把耳朵拉向 Am。間奏則用借用和弦與半音下行低音。</p>
+          <div class="prog-row" aria-label="導歌進行">
+            <button type="button" class="audio-btn" data-prog-play="prechorus">播放導歌 E → Am → Cmaj7 → D</button>
+            <ol class="prog-chips">
+              <li data-prog="導歌-0"><b>E</b><span>V/ii · G♯</span></li>
+              <li data-prog="導歌-1"><b>Am</b><span>ii</span></li>
+              <li data-prog="導歌-2"><b>Cmaj7</b><span>IV</span></li>
+              <li data-prog="導歌-3"><b>D</b><span>V</span></li>
+            </ol>
+          </div>
+          <div class="prog-row" aria-label="間奏進行">
+            <button type="button" class="audio-btn" data-prog-play="interlude">播放間奏 Fmaj7 → Em → E♭maj7 → D7</button>
+            <ol class="prog-chips">
+              <li data-prog="間奏-0"><b>Fmaj7</b><span>♭VII · 低音 F</span></li>
+              <li data-prog="間奏-1"><b>Em</b><span>vi · 低音 E</span></li>
+              <li data-prog="間奏-2"><b>E♭maj7</b><span>♭VI · 低音 E♭</span></li>
+              <li data-prog="間奏-3"><b>D7</b><span>V7 · 低音 D</span></li>
+            </ol>
+          </div>
+
+          <h2 id="references">參考出處</h2>
+          <p>正文裡每個概念出現時都附了對應連結。下面依序列出本頁使用的全部出處。</p>
+          <ol class="ref-list">
+            <li>樂手巢〈超快！三秒抓到歌曲的音階指型〉：<a href="https://www.youtube.com/watch?v=gnSOSGlV7Vc" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=gnSOSGlV7Vc</a></li>
+            <li>樂手巢〈抓歌必備！用聽的就能抓出和弦進行〉：<a href="https://www.youtube.com/watch?v=NDIxitdkzVI" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=NDIxitdkzVI</a></li>
+            <li>樂手巢〈解密順階和弦基礎樂理〉：<a href="https://www.youtube.com/watch?v=kMZ665uoZDo" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=kMZ665uoZDo</a></li>
+            <li>盧家宏〈吉他抓歌入門〉：<a href="https://www.guitarlu.net/lesson-transcribe-01-what-is-transcribing.html" target="_blank" rel="noopener noreferrer">https://www.guitarlu.net/lesson-transcribe-01-what-is-transcribing.html</a></li>
+            <li>JustinGuitar — The Process of Transcribing (TR-101)：<a href="https://www.justinguitar.com/guitar-lessons/the-process-of-transcribing-tr-101" target="_blank" rel="noopener noreferrer">https://www.justinguitar.com/guitar-lessons/the-process-of-transcribing-tr-101</a></li>
+            <li>Songscription — Ear Training for Transcription：<a href="https://www.songscription.ai/blog/ear-training-for-transcription" target="_blank" rel="noopener noreferrer">https://www.songscription.ai/blog/ear-training-for-transcription</a></li>
+            <li>The Musical Ear — How to Transcribe a Song by Ear：<a href="https://www.themusicalear.com/how-to-transcribe-a-song/" target="_blank" rel="noopener noreferrer">https://www.themusicalear.com/how-to-transcribe-a-song/</a></li>
+            <li>HelloMusicTheory — Ear Training: A Complete Guide：<a href="https://hellomusictheory.com/learn/ear-training-guide/" target="_blank" rel="noopener noreferrer">https://hellomusictheory.com/learn/ear-training-guide/</a></li>
+            <li>Riffloop — How to Transcribe Music by Ear：<a href="https://riffloop.app/how-to-transcribe-music-by-ear/" target="_blank" rel="noopener noreferrer">https://riffloop.app/how-to-transcribe-music-by-ear/</a></li>
+            <li>Tuneara — How to Transcribe a Simple Melody：<a href="https://tuneara.com/guides/transcribe-simple-melody/" target="_blank" rel="noopener noreferrer">https://tuneara.com/guides/transcribe-simple-melody/</a></li>
+            <li>Music Theory Practice — Melodic Dictation：<a href="https://music-theory-practice.com/ear-training/melodic-dictation" target="_blank" rel="noopener noreferrer">https://music-theory-practice.com/ear-training/melodic-dictation</a></li>
+            <li>Integrated Aural Skills — Introduction to Melodic Dictation：<a href="https://idaho.pressbooks.pub/auralskills/chapter/ear-training-introduction-to-melodic-dictation/" target="_blank" rel="noopener noreferrer">https://idaho.pressbooks.pub/auralskills/chapter/ear-training-introduction-to-melodic-dictation/</a></li>
+            <li>Tonic Sense — 3 Ways to Practice Melodic Dictation：<a href="https://tonicsense.com/blog/how-tonic-sense-lessons-actually-work" target="_blank" rel="noopener noreferrer">https://tonicsense.com/blog/how-tonic-sense-lessons-actually-work</a></li>
+            <li>Understanding Chord Tones and Non-Chord Tones：<a href="https://www.youtube.com/watch?v=5U3CaYEyEtI" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=5U3CaYEyEtI</a></li>
+            <li>Nathaniel School of Music — Ear Training Workout：<a href="https://www.nathanielschool.com/lessons/piano-ear-training-workout-transcribe-harmonise-transpose/" target="_blank" rel="noopener noreferrer">https://www.nathanielschool.com/lessons/piano-ear-training-workout-transcribe-harmonise-transpose/</a></li>
+            <li>Awakened Soul Productions — How to Harmonise a Melody：<a href="https://awakenedsoulproductions.com/resources/composition/harmonising-a-melody/" target="_blank" rel="noopener noreferrer">https://awakenedsoulproductions.com/resources/composition/harmonising-a-melody/</a></li>
+            <li>Guitar Social Club — Transcribing a Song by Ear：<a href="https://guitarsocialclub.com/en/blog/ear-training/transcribe-a-song-by-ear-guitar/" target="_blank" rel="noopener noreferrer">https://guitarsocialclub.com/en/blog/ear-training/transcribe-a-song-by-ear-guitar/</a></li>
+            <li>ChordCreate — How to Identify Chords by Ear：<a href="https://chordcreate.com/blog/what-chord-is-this-a-guide-to-Identifying-chords-by-ear" target="_blank" rel="noopener noreferrer">https://chordcreate.com/blog/what-chord-is-this-a-guide-to-Identifying-chords-by-ear</a></li>
+            <li>ChordSonic — How to Find the Chords of Any Song：<a href="https://chordsonic.com/blog/how-to-find-chords-of-any-song" target="_blank" rel="noopener noreferrer">https://chordsonic.com/blog/how-to-find-chords-of-any-song</a></li>
+            <li>Hoffman Academy — How to Harmonize a Melody：<a href="https://www.hoffmanacademy.com/blog/how-to-harmonize-a-melody" target="_blank" rel="noopener noreferrer">https://www.hoffmanacademy.com/blog/how-to-harmonize-a-melody</a></li>
+            <li>Comprehensive Musicianship — Introduction to Harmonizing a Melody：<a href="https://iastate.pressbooks.pub/comprehensivemusicianship/chapter/11-1-introduction-to-harmonizing-a-melody-tutorial/" target="_blank" rel="noopener noreferrer">https://iastate.pressbooks.pub/comprehensivemusicianship/chapter/11-1-introduction-to-harmonizing-a-melody-tutorial/</a></li>
+            <li>Berklee Online Music Theory Handbook：<a href="https://docshare.tips/berklee-online-music-theory-handbook_5749b1cdb6d87f58348b45de.html" target="_blank" rel="noopener noreferrer">https://docshare.tips/berklee-online-music-theory-handbook_5749b1cdb6d87f58348b45de.html</a></li>
+            <li>〈小半〉和弦與拍速資料 — 91譜：<a href="https://www.91pu.com.tw/song/2018/0320/9343.html" target="_blank" rel="noopener noreferrer">https://www.91pu.com.tw/song/2018/0320/9343.html</a></li>
+            <li>〈小半〉吉他譜 — Chord4：<a href="https://chord4.com/zh-hant/tabs/24762" target="_blank" rel="noopener noreferrer">https://chord4.com/zh-hant/tabs/24762</a></li>
+            <li>〈小半〉12/8 拍與速度資料 — 吉他幫：<a href="https://www.jitabang.com/jitapu/68875.html" target="_blank" rel="noopener noreferrer">https://www.jitabang.com/jitapu/68875.html</a></li>
+          </ol>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Guitar Learning Map</strong><p>獨立主題附錄 · 抓歌／採譜</p></div>
+      <div><p>進度只存在學習地圖頁的瀏覽器，不會上傳。</p><a href="./index.html">計畫總覽</a> · <a href="../index.html#top">回學習地圖 ↑</a></div>
+    </footer>
+    <script>
+      (function () {
+        var key = "guitar-learning-map-v1";
+        var state = {};
+        try { state = JSON.parse(localStorage.getItem(key) || "{}"); } catch (e) {}
+        var stage = state.stage || "stage1";
+        var totals = { stage1: 4, stage2: 9, stage3: 20, stage4: 16 };
+        var numbers = { stage1: "1", stage2: "2", stage3: "3", stage4: "4" };
+        var total = totals[stage] || 4;
+        var count = 0;
+        var completed = state.completed || {};
+        for (var n = 1; n <= total; n += 1) if (completed[stage + "-" + n]) count += 1;
+        var label = document.getElementById("header-progress-label");
+        var bar = document.getElementById("header-progress-bar");
+        if (label) label.textContent = "S" + (numbers[stage] || "1") + " · " + count + "/" + total;
+        if (bar) bar.style.width = Math.round((count / total) * 100) + "%";
+        var resume = state.resume;
+        var link = document.getElementById("resume-link");
+        if (link && resume && resume.stage && resume.week && resume.step) {
+          link.href = "../index.html#" + resume.stage + "-" + resume.week + "-step" + resume.step;
+        }
+      })();
+    </script>
+  </body>
+</html>

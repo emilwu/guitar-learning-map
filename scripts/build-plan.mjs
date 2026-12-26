@@ -7,6 +7,7 @@
  * Reads Markdown in content/plan/ and content/plan/src/, writes plan/*.html
  * and data/guided-flow.js. GitHub Pages serves the generated files; no CI.
  * Re-run after copying an updated lesson into content/plan/src/.
+ * Standalone appendix plan/transcribe.html is preserved and never overwritten.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -66,11 +67,15 @@ const LINK_LABELS = {
   "STAGE_3_3G_PRESCRIPTION.md": "3G 處方",
   "STAGE_3R_MANUAL_LIST_V1.md": "Stage 3 補充清單",
   "STAGE_4_INTEGRATED_CURRICULUM_V1.md": "Stage 4 課程",
+  "transcribe.html": "抓歌／採譜",
 };
+
+const STANDALONE_PAGES = ["transcribe.html"];
 
 const FILE_PAGE = {
   "LEARNING_MAP_V0.md": "index.html",
   "GLOBAL_TAXONOMY_V2.md": "appendix.html",
+  "transcribe.html": "transcribe.html",
   "STAGE_1_CURRICULUM_V1.md": "stage-1.html",
   "STAGE_1_PRACTICE_PRESCRIPTION.md": "stage-1.html#s1-rx",
   "STAGE_2_CURRICULUM_V1.md": "stage-2.html",
@@ -243,7 +248,10 @@ function renderLink(text, url, ctx) {
     return escapeHtml(text);
   }
   if (/^https?:\/\//.test(url)) {
-    return `<a href="${escapeAttr(url)}" target="_blank" rel="noreferrer">${escapeHtml(text)}</a>`;
+    return `<a href="${escapeAttr(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text)}</a>`;
+  }
+  if (/^[A-Za-z0-9._-]+\.html(?:#[A-Za-z0-9_-]+)?$/.test(url)) {
+    return `<a href="${escapeAttr(url)}">${escapeHtml(text)}</a>`;
   }
   const hash = url.includes("#") ? url.slice(url.indexOf("#")) : "";
   const base = url.split("#")[0].split("?")[0].split("/").pop();
@@ -439,7 +447,8 @@ function shell({ file, title, lede, eyebrow, toc, body, flowHash, stageColor }) 
         <a href="../index.html#roadmap">學習路線</a>
         <a href="../index.html#curriculum">每週課程</a>
         <a href="../index.html#library">Playlist</a>
-        <a href="./index.html" aria-current="page">學習計劃</a>
+        <a href="./index.html"${file === "transcribe.html" ? "" : ' aria-current="page"'}>學習計劃</a>
+        <a href="./transcribe.html"${file === "transcribe.html" ? ' aria-current="page"' : ""}>抓歌／採譜</a>
       </nav>
       <a class="header-progress" id="resume-link" href="../index.html#curriculum" aria-label="繼續上次的每週流程">
         <span id="header-progress-label">繼續</span>
@@ -623,6 +632,10 @@ const pages = [
 ];
 
 const built = pages.map(buildPage);
+for (const name of STANDALONE_PAGES) {
+  const standalone = path.join(outDir, name);
+  if (!fs.existsSync(standalone)) throw new Error(`Missing standalone appendix ${name}`);
+}
 const flowModule = await import(pathToFileURL(path.join(root, "content/guided-flow.mjs")).href);
 writeFlow(flowModule.flow);
 
