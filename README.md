@@ -26,6 +26,8 @@ section_index:
 
 `plan/index.html` 是總覽，`plan/stage-1.html` 到 `plan/stage-4.html` 是各階段原文，`plan/appendix.html` 是分類附錄。這些 HTML 由 `node scripts/build-plan.mjs` 從 `content/plan/` 與 `content/guided-flow.mjs` 產生，產生結果一併提交，GitHub Pages 不需要建置步驟。改完 Markdown 或每週流程後再跑一次腳本。
 
+`plan/transcribe.html` 是獨立主題附錄「抓歌／採譜」，含原理、圖示、出處連結與 Web Audio 示範。它不由建置腳本產生；重跑 `scripts/build-plan.mjs` 時會保留此頁，並在計劃頁導覽加上入口。
+
 ## 隱私
 
 學習進度只保存在瀏覽器 localStorage（鍵名 `guitar-learning-map-v1`）。網站沒有帳號、追蹤、上傳或伺服器資料庫。15 個 YouTube 播放清單為不公開（unlisted），需透過連結開啟。Stage 4N（Neo-Soul／Mateus）為私人，只有具權限的頻道帳號能播放。

@@ -37,7 +37,8 @@ section_index:
 | `data/curriculum.js` | Stage 1–4 課程、週次、能力閘門與十六個已驗證 Playlist IDs |
 | `data/guided-flow.js` | 每週學習方式、影片提示與練習工具連結；由建置腳本產生 |
 | `data/stage4.js` | 第一版 Stage 4 原型資料；保留作版本稽核，不再由首頁載入 |
-| `plan/*.html` | 學習計劃總覽、Stage 1–4 與分類附錄；由建置腳本產生 |
+| `plan/*.html` | 學習計劃總覽、Stage 1–4 與分類附錄；由建置腳本產生。`plan/transcribe.html` 是獨立主題附錄，建置時保留、不覆寫 |
+| `plan/transcribe.js` | 抓歌／採譜附錄的 Web Audio 點擊發聲 |
 | `content/plan/` | 計劃頁的 Markdown 來源 |
 | `content/guided-flow.mjs` | 每週流程的編輯來源 |
 | `scripts/build-plan.mjs` | 把 Markdown 與每週流程轉成靜態 HTML 與 `data/guided-flow.js` |
@@ -50,6 +51,7 @@ section_index:
 - Stage 3：20 週共同主線與完成後 4 週選修、每日 30 分鐘。
 - Stage 4：16 週共同核心與 4 週單一曲風專修、每日 35 分鐘。
 - 十五個播放清單為不公開（unlisted），Stage 4N 為私人；Bass、Stage 5、器材與舊清單清理不在網站 V1 範圍。
+- 獨立主題附錄「抓歌／採譜」提供旋律抓音、和弦判斷、圖示、出處連結，以及以陳粒〈小半〉和弦進行製作的教學發聲示範。
 
 ## 互動與隱私
 
